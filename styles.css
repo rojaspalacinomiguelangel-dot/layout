@@ -1,0 +1,142 @@
+body{
+    margin: 0;
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #fafafa
+}
+/* HEADER */
+
+header{
+    background-color: #000;
+    color: #fff;
+    padding: 20px;
+    text-align: center;
+    font-size: 22px;
+    font-weight: bold;
+    font-family: 'Times New Roman', Times, serif;
+    border-bottom: 2px solid #ddd;
+    letter-spacing: 1px;
+}
+
+   
+
+/*perfil*/
+
+
+.perfil{
+text-align: start;
+padding: 10px;
+background-color: black;
+color: white;
+
+}
+.perfil img {
+border-radius: 200px;
+width: 200px;
+height: 200px;
+transition: .3s ease;
+cursor: pointer;
+font-size: 30px;
+
+
+}
+/*grid de publicaciones*/
+.grid{
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 15px;
+    padding: 10px;
+    background-color: black;
+
+}
+.post {
+    background-color: black;
+    aspect-ratio: 1/1;
+    overflow: hidden;
+    
+}
+.post:hover{
+    border-radius: 10px;
+    transition: .3s ease;
+    
+
+
+}
+
+.post img{
+    width: 90%;
+    height: 90%;
+    object-fit: cover;
+
+
+}
+/*responsive*/
+@media (max-width: 770px) {
+    .grid {
+        grid-template-columns: repeat(2,1fr);
+        
+    }
+}
+
+button{
+    font-size: 30px;
+    border-radius: 10px;
+    border: 2px solid transparent;
+    cursor: pointer;
+    background-color: black;
+    color: white;
+    transition: .3s ease; 
+}
+
+
+button:hover{
+    border: 2px solid white;
+    color: white;
+    background-color: black;
+
+}
+
+
+.perfil{
+    font-size: 30px;
+    border-radius: 10px;
+    border: 2px solid transparent;
+    cursor: pointer;
+    background-color: black;
+    color: white;
+    transition: .3s ease;
+    text-align: center;
+
+}
+
+.perfil:hover{
+    border: 2px solid white;
+    color: #ddd;
+    background-color: black;
+
+}
+
+.perfil img:hover{
+    border: 2px solid white;
+    color: white;
+    background-color: black;
+    border: 2px solid transparent;
+
+}
+
+.destacadas{
+    text-align: left;
+    border-radius: 100px;
+    width: 200px;
+    height: 200px;
+    cursor: pointer;
+    transition: .3s ease;
+
+}
+
+.destacadas:hover{
+    border: 1px solid white;
+    background-color: palevioletred;
+    border: 2px solid transparent;
+
+}
+
